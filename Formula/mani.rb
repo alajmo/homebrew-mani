@@ -5,21 +5,21 @@
 class Mani < Formula
   desc "CLI tool to help you manage multiple repositories"
   homepage "https://manicli.com"
-  version "0.33.0"
+  version "0.34.0"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/alajmo/mani/releases/download/v0.33.0/mani_0.33.0_darwin_amd64.tar.gz"
-      sha256 "82d7aa93760d494754adf8dfbce8cc0c6376baf8ea4c79bcd14ec8c3bcc1517b"
+      url "https://github.com/alajmo/mani/releases/download/v0.34.0/mani_0.34.0_darwin_amd64.tar.gz"
+      sha256 "fdb45c287b2f128b55c94df01b0b7dd25738f4aae4bc185245f1dbee201d06b3"
 
       define_method(:install) do
         bin.install "mani"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/alajmo/mani/releases/download/v0.33.0/mani_0.33.0_darwin_arm64.tar.gz"
-      sha256 "38e96e19560e7fe9775a33356245cce393478548b1db897e0a4699a0340df7cb"
+      url "https://github.com/alajmo/mani/releases/download/v0.34.0/mani_0.34.0_darwin_arm64.tar.gz"
+      sha256 "ffe49c98c7db49861d1a7dde29264772ccf0bc2853e1c191ebd15a4d3a00830b"
 
       define_method(:install) do
         bin.install "mani"
@@ -29,15 +29,15 @@ class Mani < Formula
 
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
-      url "https://github.com/alajmo/mani/releases/download/v0.33.0/mani_0.33.0_linux_amd64.tar.gz"
-      sha256 "1769c0343c35823602d66d0763501c3bbce28ef7f3f085155c7d941c83239ea1"
+      url "https://github.com/alajmo/mani/releases/download/v0.34.0/mani_0.34.0_linux_amd64.tar.gz"
+      sha256 "5a663a930736503a814ef1bc05002469a34302657eed35e0f2639ef64788380c"
       define_method(:install) do
         bin.install "mani"
       end
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
-      url "https://github.com/alajmo/mani/releases/download/v0.33.0/mani_0.33.0_linux_arm64.tar.gz"
-      sha256 "280838cd22c242ba33149e137bdc5ced343c3ab737f6551251adfee339a19d3c"
+      url "https://github.com/alajmo/mani/releases/download/v0.34.0/mani_0.34.0_linux_arm64.tar.gz"
+      sha256 "1c7f11256b92a6df992e0b45a32a418dfd6ebedf136bdc9f3b8f78dcaf9dd502"
       define_method(:install) do
         bin.install "mani"
       end
